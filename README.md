@@ -274,6 +274,85 @@ Comprehensive research into SIP trunk providers worldwide that allow **custom Ca
 5. **Best Asia-Pacific**: Didlogic (Singapore, $0.002/min, no trunk fee)
 6. **Best Australia**: SipTalk ($0 trunk fee, pay-per-use)
 
+---
+
+## 🕵️ Zero-KYC / Minimal Verification Providers
+
+Providers that require **no ID, no address, no business registration** — email + payment only:
+
+### CallWithUs 🇺🇸
+- **Website**: https://callwithus.com
+- **KYC Level**: ⭐ **ZERO** — email only, no ID ever requested
+- **Custom CID**: ✅ Configurable outbound CLID
+- **Pricing**: Pay-as-you-go, no monthly fees. Per-min rates vary by destination
+- **Payment**: PayPal, credit card — **no crypto**
+- **DIDs**: Available in multiple countries, ~$1-2/mo
+- **SIP Server**: `sip.callwithus.com`
+- **Notes**: Old-school a2billing platform. Zero-friction signup. Best for pure SIP trunk with no questions asked.
+
+### Dellmont/Betamax Family 🇳🇱 (VoIPBuster, SipDiscount, ActionVoIP, VoIPGain, 12VoIP, Poivy, etc.)
+- **Websites**: voipbuster.com, sipdiscount.com, actionvoip.com, voipgain.com, 12voip.com, poivy.com, nonoh.net, webcalldirect.com, smartvoip.com, rynga.com
+- **KYC Level**: ⭐ **ZERO** — username + password, email optional
+- **Custom CID**: ⚠️ Limited — can set CID on purchased DIDs but no arbitrary CID
+- **Pricing**: Ultra-cheap — many destinations under $0.01/min. Some have "free" destinations
+- **Payment**: Credit card, PayPal, bank transfer — **no crypto**
+- **Free Trial**: ✅ Free calls to select destinations (limited)
+- **Notes**: All run on same Betamax platform. Great for cheap outbound calls. Limited trunk features (no full SIP trunk API). Best for simple outbound calling.
+
+### Didlogic 🇸🇬 (Global)
+- **Website**: https://didlogic.com
+- **KYC Level**: ⭐ **MINIMAL** — email + $10 deposit, no ID required
+- **Custom CID**: ✅ Custom outbound CLID per trunk
+- **Pricing**: $0.002/min, DIDs from $0.50/mo, no trunk fee
+- **Payment**: ✅ **Crypto accepted** (BTC, USDT) + PayPal, credit card
+- **Free Trial**: ✅ New accounts get up to $100 credit + free number (promo)
+- **DIDs**: 130+ countries
+- **API**: Full REST API for trunk/CID management
+- **Notes**: Best overall zero-KYC provider. Crypto payments = no card trail. 12 POPs worldwide. Singapore-based = less regulatory pressure.
+
+### Zadarma 🇺🇦🇬🇧 (Global)
+- **Website**: https://zadarma.com
+- **KYC Level**: ⭐⭐ **LOW** — email verification, optional ID at high volumes
+- **Custom CID**: ✅ Fully configurable per extension/trunk
+- **Pricing**: $0.005/min, DIDs from $1/mo, free hosted PBX
+- **Payment**: Credit card, PayPal — **no crypto**
+- **Free Trial**: ✅ $5 free credit, no card needed
+- **DIDs**: 100+ countries
+- **Notes**: Generous free tier. Optional ID only requested if call volume triggers fraud detection. UK-registered = relatively permissive.
+
+### Telnyx 🇺🇸 (Global)
+- **Website**: https://telnyx.com
+- **KYC Level**: ⭐⭐ **LOW** — email + SMS phone verification + credit card
+- **Custom CID**: ✅ BYOCID via portal/API, dynamic CID via SNI
+- **Pricing**: $0.001/min (cheapest!), DIDs from $0.50/mo
+- **Payment**: Credit card only — **no crypto**
+- **Free Trial**: ✅ $5 free credit
+- **Notes**: Requires SMS verification = real phone number needed. Best API. US-regulated but low KYC for small accounts.
+
+### VoIP.ms 🇨🇦 (Global)
+- **Website**: https://voip.ms
+- **KYC Level**: ⭐⭐ **LOW** — email + credit card/PayPal deposit ($5 min)
+- **Custom CID**: ✅✅ Most flexible — set any owned number
+- **Pricing**: $0.005/min (value route), DIDs from $0.75/mo
+- **Payment**: PayPal, credit card — **no crypto**
+- **Free Trial**: ✅ $0.25 credit on signup
+- **Notes**: MAY request manual ID verification for some accounts (especially for DID porting). Basic SIP trunk/calling works without KYC. Reddit #1 for CID flexibility.
+
+---
+
+## 🔒 KYC Comparison Matrix
+
+| Provider | Email Only | Phone Verify | ID/Address | Business Reg | Crypto | Free Credit |
+|---|---|---|---|---|---|---|
+| **CallWithUs** | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| **Dellmont/Betamax** | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ Free calls |
+| **Didlogic** | ✅ | ❌ | ❌ | ❌ | ✅ BTC/USDT | ✅ Up to $100 |
+| **Zadarma** | ✅ | ❌ | ⚠️ Optional | ❌ | ❌ | ✅ $5 |
+| **Telnyx** | ✅ | ✅ SMS | ❌ | ❌ | ❌ | ✅ $5 |
+| **VoIP.ms** | ✅ | ❌ | ⚠️ Possible | ❌ | ❌ | ✅ $0.25 |
+| **AAISP** | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ Test credit |
+| **VoIPtalk** | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ Test credit |
+
 ## 🔐 Regulatory Notes
 
 - All providers require **number ownership verification** — custom CID means setting a number you own/control as outbound Caller ID
